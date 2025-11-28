@@ -54,4 +54,4 @@ customChecks:
     remediation: please add a team label to the service
     scope:
       objectKinds:
-        - deployment
+        - Deployment
